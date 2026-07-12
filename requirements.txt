@@ -1,12 +1,16 @@
-langchain
-langchain-core
-langchain-community
-pypdf
-pymupdf
-sqlalchemy
-pymysql
+# Source of truth is pyproject.toml (uv). This file is a convenience mirror.
 chromadb
-sentence-transformers
+fastapi
+langchain
+langchain-community
+langchain-core
 langchain-groq
-sqlalchemy 
+langchain-text-splitters
+pydantic-settings
+pymupdf
 pymysql
+pypdf
+python-multipart
+sentence-transformers
+sqlalchemy
+uvicorn[standard]
