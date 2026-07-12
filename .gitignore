@@ -2,9 +2,19 @@
 __pycache__/
 *.py[oc]
 build/
-dist/
 wheels/
 *.egg-info
+.pytest_cache/
 
 # Virtual environments
 .venv
+
+# Secrets
+.env
+
+# Runtime data (vector store is rebuilt from ingested documents)
+data/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
