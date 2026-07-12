@@ -1,0 +1,12 @@
+langchain
+langchain-core
+langchain-community
+pypdf
+pymupdf
+sqlalchemy
+pymysql
+chromadb
+sentence-transformers
+langchain-groq
+sqlalchemy 
+pymysql
